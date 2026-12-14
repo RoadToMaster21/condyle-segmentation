@@ -38,8 +38,8 @@ pip install -r requirements.txt
 **2. Download the model** from 🤗 [Hugging Face](https://huggingface.co/RoadToMaster21/condyle-segmentation)
 
 ```bash
-pip install -U "huggingface_hub[cli]"
-huggingface-cli download RoadToMaster21/condyle-segmentation --local-dir ./condyle_model
+pip install -U huggingface_hub
+hf download RoadToMaster21/condyle-segmentation --local-dir ./condyle_model
 ```
 
 **3. Run inference** with nnU-Net
