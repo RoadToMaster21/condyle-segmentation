@@ -1,8 +1,6 @@
 <div align="center">
 
-# 💥 Segmentation of Condyle
-
-### Deep learning segmentation of the mandibular condyle trained on unilateral TMJ CBCT: morphological assessment and transfer to bilateral scans
+### Deep learning segmentation of the mandibular condyle trained on unilateral temporomandibular joint CBCT: morphological assessment and transfer to bilateral scans
 
 [![Paper](https://img.shields.io/badge/📄_Paper-Scientific_Reports_2026-0a7bbc?style=for-the-badge)](https://www.nature.com/articles/s41598-026-84148-0)
 [![HuggingFace](https://img.shields.io/badge/🤗_Model-Hugging_Face-FFD21E?style=for-the-badge)](https://huggingface.co/RoadToMaster21/condyle-segmentation)
@@ -23,8 +21,17 @@ Duong Phuong Thuy Nguyen\* · Nghiem Vo\* · Khoa Dang Nguyen · Ilwoo Park† �
 
 ## ✨ Highlights
 
+| | |
+|:--:|:--|
+| 🎯 | **DSC 0.985** · **HD95 0.289 mm** on unilateral test condyles |
+| ⚡ | **~8 s** per scan vs. **~566 s** manual, about **70× faster** |
+| 🩺 | **κ = 0.955** agreement on morphology (flattening, erosion, osteophyte, bifid) |
+| 🔁 | **DSC 0.969** · **HD95 0.754 mm** on bilateral scans, zero retraining |
+
 <div align="center">
 <img src="assets/Figure2.jpeg" width="620" alt="Figure 2">
+
+<sub><b>Fig. 2</b> Representative examples from the unilateral test set showing multi-view 3D overlays of ground truth and predicted condylar segmentations across different condylar shapes. Color intensity reflects the magnitude of spatial discrepancy between the two segmentations, with white indicating minimal difference.</sub>
 </div>
 
 ## 🚀 Quick start
