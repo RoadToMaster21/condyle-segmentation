@@ -21,12 +21,10 @@ Duong Phuong Thuy Nguyen\* · Nghiem Vo\* · Khoa Dang Nguyen · Ilwoo Park† �
 
 ## ✨ Highlights
 
-| | |
-|:--:|:--|
-| 🎯 | **DSC 0.985** · **HD95 0.289 mm** on unilateral test condyles |
-| ⚡ | **~8 s** per scan vs. **~566 s** manual, about **70× faster** |
-| 🩺 | **κ = 0.955** agreement on morphology (flattening, erosion, osteophyte, bifid) |
-| 🔁 | **DSC 0.969** · **HD95 0.754 mm** on bilateral scans, zero retraining |
+- **DSC 0.985** · **HD95 0.289 mm** on unilateral test condyles
+- **~8 s** per scan vs. **~566 s** manual, about **70× faster**
+- **κ = 0.955** agreement on morphology (flattening, erosion, osteophyte, bifid)
+- **DSC 0.969** · **HD95 0.754 mm** on bilateral scans, zero retraining
 
 <div align="center">
 <img src="assets/Figure2.jpeg" width="620" alt="Figure 2">
