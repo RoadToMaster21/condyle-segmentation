@@ -13,7 +13,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.7-EE4C2C?logo=pytorch&logoColor=white)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-**Duong Phuong Thuy Nguyen\*** · **Nghiem Vo\*** · Khoa Dang Nguyen · Ilwoo Park† · **Trang Thi Huyen Tu\***†
+Duong Phuong Thuy Nguyen\* · Nghiem Vo\* · Khoa Dang Nguyen · Ilwoo Park† · Trang Thi Huyen Tu\*†
 
 <sub>\* Equal contribution  · † Corresponding authors</sub>
 
@@ -31,9 +31,8 @@
 | 🔁 | **DSC 0.969** · **HD95 0.754 mm** on bilateral scans, zero retraining |
 | ⚡ | **~8 s** per scan vs. **~566 s** manual, about **70× faster** |
 | 🩺 | **κ = 0.955** agreement on morphology (flattening, erosion, osteophyte, bifid) |
-| 🧩 | One simple post-processing rule (keep the 2 largest components) cuts bilateral HD95 **9.30 → 0.76 mm** |
 
-## 🖼️ Results
+## 🔬 Results
 
 <div align="center">
 <img src="assets/Figure2.jpeg" width="620" alt="3D renderings of predicted condyles across five morphologies">
@@ -64,11 +63,13 @@ nnUNetv2_predict_from_modelfolder -i INPUT_DIR -o OUTPUT_DIR -m ./condyle_model 
 
 📚 For data format, environment variables, training and all other options, follow the official **[nnU-Net documentation](https://github.com/MIC-DKFZ/nnUNet/tree/master/documentation)**.
 
-> 💡 **Bilateral scans:** keep the **two largest connected components** of the prediction (one per condyle).
-
 ## 🔒 Data
 
-The CBCT data (261 unilateral scans from 125 patients, plus 14 bilateral scans) cannot be shared publicly because of patient privacy regulations. They are available from the corresponding authors on reasonable request.
+The CBCT data cannot be shared publicly because of patient privacy regulations. They are available from the corresponding author on reasonable request.
+
+## 📬 Contact
+
+For data requests or questions about the paper, please contact the corresponding author **Trang Thi Huyen Tu**: 📧 [trangtu@ump.edu.vn](mailto:trangtu@ump.edu.vn)
 
 ## 📖 Citation
 
