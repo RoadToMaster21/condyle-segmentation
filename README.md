@@ -45,7 +45,7 @@ huggingface-cli download RoadToMaster21/condyle-segmentation --local-dir ./condy
 **3. Run inference** with nnU-Net
 
 ```bash
-nnUNetv2_predict_from_modelfolder -i INPUT_DIR -o OUTPUT_DIR -m ./condyle_model -f all
+nnUNetv2_predict_from_modelfolder -i INPUT_DIR -o OUTPUT_DIR -m ./condyle_model -f 0
 ```
 
 📚 For data format, environment variables, training and all other options, follow the official **[nnU-Net documentation](https://github.com/MIC-DKFZ/nnUNet/tree/master/documentation)**.
