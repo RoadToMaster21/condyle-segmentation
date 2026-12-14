@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦴 Condyle-Seg
+# 💥 Segmentation of Condyle
 
 ### Deep learning segmentation of the mandibular condyle trained on unilateral TMJ CBCT: morphological assessment and transfer to bilateral scans
 
@@ -23,21 +23,19 @@ Duong Phuong Thuy Nguyen\* · Nghiem Vo\* · Khoa Dang Nguyen · Ilwoo Park† �
 
 ## ✨ Highlights
 
-> **Train on unilateral, segment bilateral.** One ResEnc nnU-Net trained only on unilateral TMJ CBCT transfers to bilateral scans with different acquisition parameters, **without retraining**.
-
 | | |
 |:--:|:--|
 | 🎯 | **DSC 0.985** · **HD95 0.289 mm** on unilateral test condyles |
-| 🔁 | **DSC 0.969** · **HD95 0.754 mm** on bilateral scans, zero retraining |
 | ⚡ | **~8 s** per scan vs. **~566 s** manual, about **70× faster** |
 | 🩺 | **κ = 0.955** agreement on morphology (flattening, erosion, osteophyte, bifid) |
+| 🔁 | **DSC 0.969** · **HD95 0.754 mm** on bilateral scans, zero retraining |
 
 ## 🔬 Results
 
 <div align="center">
 <img src="assets/Figure2.jpeg" width="620" alt="3D renderings of predicted condyles across five morphologies">
 
-<sub><b>Figure 2.</b> Predicted condyles across five morphologies (rounded, angled, bifid, flattened, irregular): DSC ≥ 0.985 and NSD ≥ 0.992 in every case.</sub>
+<sub><b>Fig. 2</b> Representative examples from the unilateral test set showing multi-view 3D overlays of ground truth and predicted condylar segmentations across different condylar shapes. Color intensity reflects the magnitude of spatial discrepancy between the two segmentations, with white indicating minimal difference.</sub>
 </div>
 
 ## 🚀 Quick start
@@ -63,13 +61,9 @@ nnUNetv2_predict_from_modelfolder -i INPUT_DIR -o OUTPUT_DIR -m ./condyle_model 
 
 📚 For data format, environment variables, training and all other options, follow the official **[nnU-Net documentation](https://github.com/MIC-DKFZ/nnUNet/tree/master/documentation)**.
 
-## 🔒 Data
-
-The CBCT data cannot be shared publicly because of patient privacy regulations. They are available from the corresponding author on reasonable request.
-
 ## 📬 Contact
 
-For data requests or questions about the paper, please contact the corresponding author **Trang Thi Huyen Tu**: 📧 [trangtu@ump.edu.vn](mailto:trangtu@ump.edu.vn)
+The CBCT data cannot be shared publicly because of patient privacy regulations. They are available from the corresponding author on reasonable request. For data requests or questions about the paper, please contact **Trang Thi Huyen Tu**: [trangtu@ump.edu.vn](mailto:trangtu@ump.edu.vn)
 
 ## 📖 Citation
 
