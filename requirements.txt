@@ -1,0 +1,29 @@
+# Environment used in this study (Python 3.10.14, CUDA 12.8).
+# Install PyTorch for your CUDA version first if it differs: https://pytorch.org/get-started/locally/
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+
+nnunetv2==2.6.2
+
+# Direct dependencies of nnunetv2, pinned to the versions used in this study
+acvl_utils==0.2.5
+batchgenerators==0.25.1
+batchgeneratorsv2==0.3.0
+blosc2==3.12.2
+dynamic_network_architectures==0.4.2
+einops==0.8.1
+graphviz==0.21
+imagecodecs==2025.3.30
+matplotlib==3.10.3
+nibabel==5.3.3
+numpy==2.1.2
+pandas==2.3.3
+requests==2.32.5
+scikit-image==0.25.2
+scikit-learn==1.7.2
+scipy==1.15.3
+seaborn==0.13.2
+simpleitk==2.5.2
+tifffile==2025.5.10
+tqdm==4.67.1
+yacs==0.1.8

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "TMJ Condyle Segmentation"
+repository-code: "https://github.com/RoadToMaster21/condyle-segmentation"
+license: MIT
+authors:
+  - family-names: Nguyen
+    given-names: Duong Phuong Thuy
+  - family-names: Vo
+    given-names: Nghiem
+  - family-names: Nguyen
+    given-names: Khoa Dang
+  - family-names: Park
+    given-names: Ilwoo
+  - family-names: Tu
+    given-names: Trang Thi Huyen
+preferred-citation:
+  type: article
+  title: "Deep learning segmentation of the mandibular condyle trained on unilateral temporomandibular joint CBCT: morphological assessment and transfer to bilateral scans"
+  authors:
+    - family-names: Nguyen
+      given-names: Duong Phuong Thuy
+    - family-names: Vo
+      given-names: Nghiem
+    - family-names: Nguyen
+      given-names: Khoa Dang
+    - family-names: Park
+      given-names: Ilwoo
+    - family-names: Tu
+      given-names: Trang Thi Huyen
+  journal: "Scientific Reports"
+  year: 2026
+  doi: "10.1038/s41598-026-84148-0"
+  url: "https://doi.org/10.1038/s41598-026-84148-0"
