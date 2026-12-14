@@ -23,19 +23,8 @@ Duong Phuong Thuy Nguyen\* · Nghiem Vo\* · Khoa Dang Nguyen · Ilwoo Park† �
 
 ## ✨ Highlights
 
-| | |
-|:--:|:--|
-| 🎯 | **DSC 0.985** · **HD95 0.289 mm** on unilateral test condyles |
-| ⚡ | **~8 s** per scan vs. **~566 s** manual, about **70× faster** |
-| 🩺 | **κ = 0.955** agreement on morphology (flattening, erosion, osteophyte, bifid) |
-| 🔁 | **DSC 0.969** · **HD95 0.754 mm** on bilateral scans, zero retraining |
-
-## 🔬 Results
-
 <div align="center">
-<img src="assets/Figure2.jpeg" width="620" alt="3D renderings of predicted condyles across five morphologies">
-
-<sub><b>Fig. 2</b> Representative examples from the unilateral test set showing multi-view 3D overlays of ground truth and predicted condylar segmentations across different condylar shapes. Color intensity reflects the magnitude of spatial discrepancy between the two segmentations, with white indicating minimal difference.</sub>
+<img src="assets/Figure2.jpeg" width="620" alt="Figure 2">
 </div>
 
 ## 🚀 Quick start
