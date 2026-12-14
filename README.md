@@ -2,7 +2,7 @@
 
 Official implementation of:
 
-"Deep learning-based mandibular condyle segmentation on unilateral temporomandibular joint CBCT: morphological outcome evaluation and protocol-shift evaluation on bilateral imaging"
+"Deep learning segmentation of the mandibular condyle trained on unilateral temporomandibular joint CBCT: morphological assessment and transfer to bilateral scans"
 
 ## Status
 
